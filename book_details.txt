@@ -1,0 +1,3 @@
+Title: getByLabel('Learning JavaScript Design Patterns')
+Author: getByText('Addy Osmani', { exact: true })
+Publisher: getByText('O\'Reilly Media', { exact: true })
