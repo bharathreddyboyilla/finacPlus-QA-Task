@@ -45,5 +45,6 @@ test('Test reqres.in API interaction', async ({ page }) => {
   const putResponseText = await responseBody.textContent();
   const updatedUserResponse = JSON.parse(putResponseText);
   expect(updatedUserResponse.name).toBe(config.updatedName);
+
   console.log('API All Happy'); //logs happy if all good
 });
